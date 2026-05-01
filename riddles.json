@@ -1,0 +1,129 @@
+{
+  "0": [
+    {"question":"If f(x)=x^x, then f'(x)=?","answer":"x^x(lnx+1)","hint":"Log differentiation","options":["x^x(lnx+1)","x^xlnx","x^(x-1)","ln(x^x)"]},
+    {"question":"lim x→0 (sinx/x)?","answer":"1","hint":"Standard limit","options":["1","0","∞","-1"]},
+    {"question":"If A=[1 2;3 4], det(A)?","answer":"-2","hint":"ad-bc","options":["-2","2","10","-10"]},
+    {"question":"Derivative of ln(sinx)?","answer":"cotx","hint":"Chain rule","options":["cotx","tanx","secx","cosecx"]},
+    {"question":"Work done in circular motion?","answer":"0","hint":"Force ⟂ displacement","options":["0","mv^2/r","1/2mv^2","infinite"]},
+
+    {"question":"Derivative of tan^-1(x)?","answer":"1/(1+x^2)","hint":"Inverse trig","options":["1/(1+x^2)","1/(1-x^2)","tanx","sec^2x"]},
+    {"question":"sin^2x+cos^2x=?","answer":"1","hint":"Identity","options":["1","0","2","x"]},
+    {"question":"If velocity doubles, KE becomes?","answer":"4 times","hint":"v^2 relation","options":["4 times","2 times","8 times","same"]},
+    {"question":"pH of 0.01M HCl?","answer":"2","hint":"-log10","options":["2","1","3","4"]},
+    {"question":"Rank of identity matrix?","answer":"n","hint":"Full rank","options":["n","1","0","n-1"]},
+
+    {"question":"Derivative of e^x sinx?","answer":"e^x(sinx+cosx)","hint":"Product rule","options":["e^x(sinx+cosx)","e^xsinx","cosx","sinx"]},
+    {"question":"Escape velocity ∝ ?","answer":"sqrt(gR)","hint":"Energy relation","options":["sqrt(gR)","gR","R/g","1/R"]},
+    {"question":"tan45?","answer":"1","hint":"Basic trig","options":["1","0","√3","1/√3"]},
+    {"question":"Which has max boiling point?","answer":"hf","hint":"H-bonding","options":["hf","hcl","hbr","hi"]},
+    {"question":"Derivative of cosx?","answer":"-sinx","hint":"Trig derivative","options":["-sinx","sinx","cosx","-cosx"]},
+
+    {"question":"Unit of electric field?","answer":"n/c","hint":"Force per charge","options":["n/c","volt","ampere","ohm"]},
+    {"question":"Integral of 1/(x^2+1)?","answer":"tan^-1x","hint":"Standard","options":["tan^-1x","lnx","1/x","secx"]},
+    {"question":"cos0?","answer":"1","hint":"Basic trig","options":["1","0","-1","∞"]},
+    {"question":"Derivative of x^3?","answer":"3x^2","hint":"Power rule","options":["3x^2","x^2","2x","x"]},
+    {"question":"Ohm’s law?","answer":"v=ir","hint":"Voltage relation","options":["v=ir","p=iv","f=ma","w=fs"]},
+
+    {"question":"Unit of capacitance?","answer":"farad","hint":"Electrical","options":["farad","henry","ohm","volt"]},
+    {"question":"sin30?","answer":"0.5","hint":"Special angle","options":["0.5","1","0","√3/2"]},
+    {"question":"Derivative of ln x?","answer":"1/x","hint":"Log derivative","options":["1/x","x","lnx","e^x"]},
+    {"question":"cos60?","answer":"0.5","hint":"Basic trig","options":["0.5","1","0","√3/2"]},
+    {"question":"Unit of power?","answer":"watt","hint":"Energy/time","options":["watt","joule","volt","ohm"]}
+  ],
+
+  "1": [
+    {"question":"Derivative of x^sinx?","answer":"x^sinx(cosxlnx+sinx/x)","hint":"Log differentiation","options":["x^sinx(cosxlnx+sinx/x)","sinx","cosx","x^sinx"]},
+    {"question":"Work-energy theorem?","answer":"w=ke","hint":"Energy relation","options":["w=ke","f=ma","v=ir","p=mv"]},
+    {"question":"tan60?","answer":"√3","hint":"Special angle","options":["√3","1","0","1/√3"]},
+    {"question":"Derivative of cotx?","answer":"-cosec^2x","hint":"Trig derivative","options":["-cosec^2x","cosec^2x","sec^2x","tanx"]},
+    {"question":"Unit of resistance?","answer":"ohm","hint":"Electrical","options":["ohm","volt","ampere","watt"]},
+
+    {"question":"sin45?","answer":"1/√2","hint":"Special angle","options":["1/√2","1","0","√3/2"]},
+    {"question":"cos45?","answer":"1/√2","hint":"Same as sin45","options":["1/√2","1","0","√3/2"]},
+    {"question":"Derivative of secx?","answer":"secxtanx","hint":"Trig derivative","options":["secxtanx","tanx","cotx","cosecx"]},
+    {"question":"Unit of magnetic field?","answer":"tesla","hint":"Magnetism","options":["tesla","volt","ampere","ohm"]},
+    {"question":"lim x→∞ (1+1/x)^x?","answer":"e","hint":"Standard limit","options":["e","1","∞","0"]},
+
+    {"question":"Derivative of sinx cosx?","answer":"cos2x","hint":"Use identity","options":["cos2x","sin2x","tanx","cotx"]},
+    {"question":"Energy relation?","answer":"mc^2","hint":"Einstein","options":["mc^2","f=ma","v=ir","pv=nrt"]},
+    {"question":"tan0?","answer":"0","hint":"Basic trig","options":["0","1","-1","∞"]},
+    {"question":"Derivative of e^(2x)?","answer":"2e^2x","hint":"Chain rule","options":["2e^2x","e^2x","2x","e^x"]},
+    {"question":"cos180?","answer":"-1","hint":"Special angle","options":["-1","1","0","∞"]},
+
+    {"question":"Unit of charge?","answer":"coulomb","hint":"Electric charge","options":["coulomb","volt","ampere","ohm"]},
+    {"question":"sin90?","answer":"1","hint":"Max value","options":["1","0","-1","∞"]},
+    {"question":"Derivative of 1/x?","answer":"-1/x^2","hint":"Power rule","options":["-1/x^2","1/x^2","x^2","-x^2"]},
+    {"question":"Unit of frequency?","answer":"hertz","hint":"Hz","options":["hertz","joule","watt","volt"]},
+    {"question":"cos90?","answer":"0","hint":"Basic trig","options":["0","1","-1","∞"]},
+
+    {"question":"Derivative of tanx?","answer":"sec^2x","hint":"Trig derivative","options":["sec^2x","tanx","cotx","cosec^2x"]},
+    {"question":"sin180?","answer":"0","hint":"Special angle","options":["0","1","-1","∞"]},
+    {"question":"Derivative of ln(x^2)?","answer":"2/x","hint":"Chain rule","options":["2/x","1/x","x","2x"]},
+    {"question":"cos270?","answer":"0","hint":"Special angle","options":["0","1","-1","∞"]},
+    {"question":"tan90?","answer":"undefined","hint":"Division by zero","options":["undefined","0","1","∞"]}
+  ],
+
+  "2": [
+    {"question":"∫e^x sinx dx?","answer":"e^x(sinx-cosx)/2","hint":"Repeated integration","options":["e^x(sinx-cosx)/2","e^xsinx","cosx","sinx"]},
+    {"question":"Rate law depends on?","answer":"mechanism","hint":"Not stoichiometry","options":["mechanism","stoichiometry","pressure","temperature only"]},
+    {"question":"Derivative of ln(sinx)?","answer":"cotx","hint":"Chain rule","options":["cotx","tanx","secx","cosecx"]},
+    {"question":"sin270?","answer":"-1","hint":"Special angle","options":["-1","1","0","∞"]},
+    {"question":"cos360?","answer":"1","hint":"Full circle","options":["1","0","-1","∞"]},
+
+    {"question":"Derivative of cosecx?","answer":"-cosecxcotx","hint":"Trig derivative","options":["-cosecxcotx","cosecxcotx","secxtanx","tanx"]},
+    {"question":"Gas law?","answer":"pv=nrt","hint":"Ideal gas","options":["pv=nrt","f=ma","v=ir","e=mc2"]},
+    {"question":"Derivative of sinx?","answer":"cosx","hint":"Basic derivative","options":["cosx","sinx","-cosx","-sinx"]},
+    {"question":"tan30?","answer":"1/√3","hint":"Special angle","options":["1/√3","√3","1","0"]},
+    {"question":"cos60?","answer":"0.5","hint":"Basic trig","options":["0.5","1","0","√3/2"]},
+
+    {"question":"Derivative of x^n?","answer":"nx^(n-1)","hint":"General rule","options":["nx^(n-1)","x^n","n","1"]},
+    {"question":"Work formula?","answer":"fs","hint":"Force×distance","options":["fs","mv","ma","p/v"]},
+    {"question":"Derivative of logx?","answer":"1/x","hint":"Same as ln","options":["1/x","x","logx","e^x"]},
+    {"question":"sin0?","answer":"0","hint":"Basic trig","options":["0","1","-1","∞"]},
+    {"question":"cos30?","answer":"√3/2","hint":"Special angle","options":["√3/2","1","0","1/2"]},
+
+    {"question":"Derivative of e^x?","answer":"e^x","hint":"Unique function","options":["e^x","x","1","0"]},
+    {"question":"Unit of inductance?","answer":"henry","hint":"Electrical","options":["henry","farad","ohm","volt"]},
+    {"question":"tan180?","answer":"0","hint":"Special angle","options":["0","1","-1","∞"]},
+    {"question":"Derivative of x^2?","answer":"2x","hint":"Basic derivative","options":["2x","x","x^2","1"]},
+    {"question":"sin60?","answer":"√3/2","hint":"Special angle","options":["√3/2","1","0","1/2"]},
+
+    {"question":"Derivative of ln(e^x)?","answer":"1","hint":"Simplify first","options":["1","x","e^x","lnx"]},
+    {"question":"cos120?","answer":"-0.5","hint":"Special angle","options":["-0.5","0.5","1","0"]},
+    {"question":"tan60?","answer":"√3","hint":"Basic trig","options":["√3","1","0","1/√3"]},
+    {"question":"Derivative of sin^2x?","answer":"2sinxcosx","hint":"Chain rule","options":["2sinxcosx","sinx","cosx","tanx"]},
+    {"question":"cos150?","answer":"-√3/2","hint":"Quadrant","options":["-√3/2","√3/2","1","0"]}
+  ],
+
+  "3": [
+    {"question":"Derivative of x^x ln x?","answer":"x^x(lnx+1)lnx + x^x/x","hint":"Product + log diff","options":["x^x(lnx+1)lnx + x^x/x","x^xlnx","lnx","x^x"]},
+    {"question":"lim x→0 (1-cosx)/x^2?","answer":"1/2","hint":"Standard expansion","options":["1/2","1","0","∞"]},
+    {"question":"If det=0 then matrix is?","answer":"singular matrix","hint":"No inverse","options":["singular matrix","identity","orthogonal","unit"]},
+    {"question":"Strongest oxidizing agent?","answer":"f2","hint":"Top halogen","options":["f2","cl2","br2","i2"]},
+    {"question":"Derivative of tan^-1(2x)?","answer":"2/(1+4x^2)","hint":"Chain rule","options":["2/(1+4x^2)","1/(1+x^2)","tanx","sec^2x"]},
+
+    {"question":"Work done by conservative force?","answer":"path independent","hint":"Depends only endpoints","options":["path independent","path dependent","zero","infinite"]},
+    {"question":"Derivative of e^(x^2)?","answer":"2xe^(x^2)","hint":"Chain rule","options":["2xe^(x^2)","e^(x^2)","x^2","2x"]},
+    {"question":"Eigenvalues of identity matrix?","answer":"1","hint":"Diagonal","options":["1","0","-1","2"]},
+    {"question":"pH increases means?","answer":"less acidic","hint":"Opposite acidity","options":["less acidic","more acidic","neutral","none"]},
+    {"question":"Integral of sec^2x?","answer":"tanx","hint":"Derivative inverse","options":["tanx","secx","cosx","sinx"]},
+
+    {"question":"Derivative of ln(x^x)?","answer":"lnx+1","hint":"Simplify","options":["lnx+1","lnx","x","1"]},
+    {"question":"Unit of work?","answer":"joule","hint":"Energy","options":["joule","watt","newton","volt"]},
+    {"question":"tan270?","answer":"undefined","hint":"Division by zero","options":["undefined","0","1","∞"]},
+    {"question":"Derivative of x sinx?","answer":"sinx+xcosx","hint":"Product rule","options":["sinx+xcosx","sinx","cosx","xsinx"]},
+    {"question":"cos210?","answer":"-√3/2","hint":"Quadrant","options":["-√3/2","√3/2","1","0"]},
+
+    {"question":"Derivative of sin(x^2)?","answer":"2xcos(x^2)","hint":"Chain rule","options":["2xcos(x^2)","cosx","sinx","2xsinx"]},
+    {"question":"Unit of pressure?","answer":"pascal","hint":"Force/area","options":["pascal","watt","joule","newton"]},
+    {"question":"sin360?","answer":"0","hint":"Full circle","options":["0","1","-1","∞"]},
+    {"question":"Derivative of ln(sinx cosx)?","answer":"cotx-tanx","hint":"Log + product","options":["cotx-tanx","tanx","cotx","secx"]},
+    {"question":"cos330?","answer":"√3/2","hint":"Quadrant","options":["√3/2","-√3/2","1","0"]},
+
+    {"question":"Derivative of (x^2+1)^2?","answer":"4x(x^2+1)","hint":"Chain rule","options":["4x(x^2+1)","2x","x^2","2(x^2+1)"]},
+    {"question":"Unit of energy?","answer":"joule","hint":"SI unit","options":["joule","watt","volt","ampere"]},
+    {"question":"tan360?","answer":"0","hint":"Full circle","options":["0","1","-1","∞"]},
+    {"question":"Derivative of cos(x^2)?","answer":"-2xsin(x^2)","hint":"Chain rule","options":["-2xsin(x^2)","cosx","sinx","2xcosx"]},
+    {"question":"cos300?","answer":"1/2","hint":"Quadrant","options":["1/2","-1/2","1","0"]}
+  ]
+}
